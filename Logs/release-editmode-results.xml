@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="35" result="Passed" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.2630289">
+  <test-suite type="TestSuite" id="1045" name="Biohazard Island" fullname="Biohazard Island" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.263029" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1083" name="Assembly-CSharp-Editor.dll" fullname="D:/unity/project/Biohazard Island/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.255112" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29808" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1084" name="BiohazardIsland" fullname="BiohazardIsland" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.254709" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1085" name="Editor" fullname="BiohazardIsland.Editor" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.250898" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1046" name="BalanceTests" fullname="BiohazardIsland.Editor.BalanceTests" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.066585" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1052" name="ArenaClampKeepsActorsInsidePlayableBounds" fullname="BiohazardIsland.Editor.BalanceTests.ArenaClampKeepsActorsInsidePlayableBounds" methodname="ArenaClampKeepsActorsInsidePlayableBounds" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1405424082" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.010058" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1071" name="BossHasAutoTargetPriorityOverTrashMobs" fullname="BiohazardIsland.Editor.BalanceTests.BossHasAutoTargetPriorityOverTrashMobs" methodname="BossHasAutoTargetPriorityOverTrashMobs" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1110002231" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.003416" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1073" name="BundledFontCoversGameChineseAndLatin" fullname="BiohazardIsland.Editor.BalanceTests.BundledFontCoversGameChineseAndLatin" methodname="BundledFontCoversGameChineseAndLatin" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="2107096232" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.016960" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1072" name="CoopXpShareIsRoundedUpWithoutChangingCollectorAmount" fullname="BiohazardIsland.Editor.BalanceTests.CoopXpShareIsRoundedUpWithoutChangingCollectorAmount" methodname="CoopXpShareIsRoundedUpWithoutChangingCollectorAmount" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1335233496" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000329" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1054" name="DefaultWeaponMatchesLegacyNumbers" fullname="BiohazardIsland.Editor.BalanceTests.DefaultWeaponMatchesLegacyNumbers" methodname="DefaultWeaponMatchesLegacyNumbers" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1838504730" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000832" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1068" name="DeviceLayoutHandlesLandscapePortraitAndTablets" fullname="BiohazardIsland.Editor.BalanceTests.DeviceLayoutHandlesLandscapePortraitAndTablets" methodname="DeviceLayoutHandlesLandscapePortraitAndTablets" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="9652981" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000523" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1050" name="EnemyHealthScalesWithWaveAndCrew" fullname="BiohazardIsland.Editor.BalanceTests.EnemyHealthScalesWithWaveAndCrew" methodname="EnemyHealthScalesWithWaveAndCrew" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1478179946" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000205" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1060" name="EnemyProjectilesIgnoreWeaponProfile" fullname="BiohazardIsland.Editor.BalanceTests.EnemyProjectilesIgnoreWeaponProfile" methodname="EnemyProjectilesIgnoreWeaponProfile" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="174542905" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.002376" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1057" name="InvalidWeaponFallsBackToRifle" fullname="BiohazardIsland.Editor.BalanceTests.InvalidWeaponFallsBackToRifle" methodname="InvalidWeaponFallsBackToRifle" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1643398641" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.001276" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1049" name="MaxedUpgradesAreNotOffered" fullname="BiohazardIsland.Editor.BalanceTests.MaxedUpgradesAreNotOffered" methodname="MaxedUpgradesAreNotOffered" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1345069861" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000500" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1066" name="NewUpgradeMechanicsAreBoundedAndRoleSpecific" fullname="BiohazardIsland.Editor.BalanceTests.NewUpgradeMechanicsAreBoundedAndRoleSpecific" methodname="NewUpgradeMechanicsAreBoundedAndRoleSpecific" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1599141180" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000452" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1067" name="PackedStacksRoundTripAndClamp" fullname="BiohazardIsland.Editor.BalanceTests.PackedStacksRoundTripAndClamp" methodname="PackedStacksRoundTripAndClamp" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="375229320" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000491" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1065" name="PhaseAndRarityLabelsUseSimplifiedChinese" fullname="BiohazardIsland.Editor.BalanceTests.PhaseAndRarityLabelsUseSimplifiedChinese" methodname="PhaseAndRarityLabelsUseSimplifiedChinese" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1679075566" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000494" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1064" name="PlayerFacingCatalogUsesSimplifiedChinese" fullname="BiohazardIsland.Editor.BalanceTests.PlayerFacingCatalogUsesSimplifiedChinese" methodname="PlayerFacingCatalogUsesSimplifiedChinese" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="332635239" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000221" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1059" name="ProjectileScaleFollowsWeaponRole" fullname="BiohazardIsland.Editor.BalanceTests.ProjectileScaleFollowsWeaponRole" methodname="ProjectileScaleFollowsWeaponRole" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="343018120" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000151" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1062" name="ShotgunBeatsRifleUpCloseButLosesAtRange" fullname="BiohazardIsland.Editor.BalanceTests.ShotgunBeatsRifleUpCloseButLosesAtRange" methodname="ShotgunBeatsRifleUpCloseButLosesAtRange" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="164201714" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000294" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1051" name="SpawnIntervalHasSafeFloor" fullname="BiohazardIsland.Editor.BalanceTests.SpawnIntervalHasSafeFloor" methodname="SpawnIntervalHasSafeFloor" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="59338767" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000149" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1070" name="TouchControlsHaveDistinctCachedPixelArt" fullname="BiohazardIsland.Editor.BalanceTests.TouchControlsHaveDistinctCachedPixelArt" methodname="TouchControlsHaveDistinctCachedPixelArt" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1912888998" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.004634" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1069" name="TouchStickNormalizationIsStableAndBounded" fullname="BiohazardIsland.Editor.BalanceTests.TouchStickNormalizationIsStableAndBounded" methodname="TouchStickNormalizationIsStableAndBounded" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1529543791" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000674" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1063" name="UpgradeCatalogHasRarityAndDistinctIcons" fullname="BiohazardIsland.Editor.BalanceTests.UpgradeCatalogHasRarityAndDistinctIcons" methodname="UpgradeCatalogHasRarityAndDistinctIcons" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1028031961" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.010010" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1048" name="UpgradeChoicesAreUniqueAndInsideCatalog" fullname="BiohazardIsland.Editor.BalanceTests.UpgradeChoicesAreUniqueAndInsideCatalog" methodname="UpgradeChoicesAreUniqueAndInsideCatalog" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="224249392" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000616" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1053" name="WeaponCatalogIsCompleteAndValid" fullname="BiohazardIsland.Editor.BalanceTests.WeaponCatalogIsCompleteAndValid" methodname="WeaponCatalogIsCompleteAndValid" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1214466173" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000222" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1061" name="WeaponFalloffMatchesRole" fullname="BiohazardIsland.Editor.BalanceTests.WeaponFalloffMatchesRole" methodname="WeaponFalloffMatchesRole" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1829021287" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000354" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1056" name="WeaponStatsStillScaleWithUpgrades" fullname="BiohazardIsland.Editor.BalanceTests.WeaponStatsStillScaleWithUpgrades" methodname="WeaponStatsStillScaleWithUpgrades" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="938370799" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000106" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1055" name="WeaponVariantsTradePowerForRole" fullname="BiohazardIsland.Editor.BalanceTests.WeaponVariantsTradePowerForRole" methodname="WeaponVariantsTradePowerForRole" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="233582349" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000091" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1058" name="WeaponVisualProfilesAreDistinct" fullname="BiohazardIsland.Editor.BalanceTests.WeaponVisualProfilesAreDistinct" methodname="WeaponVisualProfilesAreDistinct" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="1212665432" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000686" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1047" name="XpRequirementIncreasesWithLevel" fullname="BiohazardIsland.Editor.BalanceTests.XpRequirementIncreasesWithLevel" methodname="XpRequirementIncreasesWithLevel" classname="BiohazardIsland.Editor.BalanceTests" runstate="Runnable" seed="15144193" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.000124" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1074" name="StartMenuTests" fullname="BiohazardIsland.Editor.StartMenuTests" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.179794" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1075" name="DefaultStatusMessagesUseSimplifiedChinese" fullname="BiohazardIsland.Editor.StartMenuTests.DefaultStatusMessagesUseSimplifiedChinese" methodname="DefaultStatusMessagesUseSimplifiedChinese" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="1394149549" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.125818" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1078" name="JoinActionRevealsConnectionPanel" fullname="BiohazardIsland.Editor.StartMenuTests.JoinActionRevealsConnectionPanel" methodname="JoinActionRevealsConnectionPanel" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="1337826042" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.009010" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1080" name="JoinPanelCanBeClosedWithoutConnecting" fullname="BiohazardIsland.Editor.StartMenuTests.JoinPanelCanBeClosedWithoutConnecting" methodname="JoinPanelCanBeClosedWithoutConnecting" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="2095351" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.006812" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1076" name="MenuContentStaysInsideReferenceCanvas" fullname="BiohazardIsland.Editor.StartMenuTests.MenuContentStaysInsideReferenceCanvas" methodname="MenuContentStaysInsideReferenceCanvas" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="2074855776" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.007324" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1077" name="OnlineErrorsUseSimplifiedChinese" fullname="BiohazardIsland.Editor.StartMenuTests.OnlineErrorsUseSimplifiedChinese" methodname="OnlineErrorsUseSimplifiedChinese" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="720707991" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.007572" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1082" name="OnlineMenuOpensAndReturns" fullname="BiohazardIsland.Editor.StartMenuTests.OnlineMenuOpensAndReturns" methodname="OnlineMenuOpensAndReturns" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="30207547" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.008261" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1079" name="QuitActionRequiresConfirmation" fullname="BiohazardIsland.Editor.StartMenuTests.QuitActionRequiresConfirmation" methodname="QuitActionRequiresConfirmation" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="106225894" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.006600" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1081" name="QuitConfirmationCanBeCancelled" fullname="BiohazardIsland.Editor.StartMenuTests.QuitConfirmationCanBeCancelled" methodname="QuitConfirmationCanBeCancelled" classname="BiohazardIsland.Editor.StartMenuTests" runstate="Runnable" seed="77031219" result="Passed" start-time="2026-12-01 06:04:43Z" end-time="2026-12-01 06:04:43Z" duration="0.006556" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- LAN/loopback HTTP remains available for a self-hosted development server.
+         The online UI still rejects insecure public-Internet login endpoints. -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>

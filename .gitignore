@@ -1,0 +1,70 @@
+# =========================
+# Unity 生成目录
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# 构建 / 日志默认全部忽略，只保留少量验收证据
+[Bb]uilds/**
+!Builds/Shots/
+!Builds/Shots/Final/
+!Builds/Shots/Final/**
+!Builds/Android/
+!Builds/Android/安装说明.txt
+
+[Ll]ogs/**
+!Logs/Stress-performance.json
+!Logs/release-editmode-results.xml
+
+# =========================
+# IDE / 生成工程文件
+# =========================
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+
+# =========================
+# 服务端构建产物与本地数据
+# =========================
+Server/**/bin/
+Server/**/obj/
+Server/Publish/
+Server/Data/
+Server/.vs/
+Server/**/*.pdb
+Server/**/*.user
+
+# =========================
+# 本地敏感 / 过程文件
+# =========================
+DEVELOPMENT_PROGRESS.md
+.env
+.env.*
+*.secret
+appsettings.Development.json
+
+# =========================
+# 系统 / 工具
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+NVIDIA Corporation/
+.trae/

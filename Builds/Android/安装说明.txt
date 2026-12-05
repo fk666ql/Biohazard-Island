@@ -1,0 +1,28 @@
+BIOHAZARD ISLAND / 生化孤岛 — Android 测试版
+
+【设备与安装】
+- 支持 Android 7.0（API 24）及以上，ARM64 与 ARMv7，目标 API 36。
+- 使用横屏；左侧虚拟摇杆移动，武器自动射击，按钮直接触控。
+- 将 BiohazardIsland.apk 复制到手机，按系统提示允许安装未知来源应用。
+- 本包使用 Android Debug 测试证书签名，不是应用商店正式发布签名。
+- 已验证 APK 构建、双架构原生库、包名、SDK 等级和签名；构建时未连接 Android 真机，真机兼容性仍需在实际设备上复核。
+
+【与 Windows 跨设备局域网游戏】
+1. Windows 电脑与手机连接同一局域网。
+2. 电脑启动 Server\Start-OnlineServices.ps1，再运行专用服务器：
+   Server\Start-DedicatedServer.ps1 -ServerUser <服务器账号> -PublicAddress <电脑局域网IPv4>
+3. 手机打开游戏 ONLINE：
+   服务地址填 http://<电脑局域网IPv4>:8080
+   不要填 127.0.0.1，该地址代表手机自身。
+4. 登录独立账号，刷新公共大厅或输入六位房间码加入。
+5. 若无法连接，在电脑的可信私人网络防火墙中放行 TCP 8080 和 UDP 7777。
+
+也可不启用账号服务：电脑 HOST / SOLO，手机 JOIN HOST 填电脑局域网 IPv4、端口 7777。
+
+【公网与安全】
+公网 UDP 7777 需要路由器端口映射；公网账号 API 必须使用 HTTPS。
+本版没有 Relay / NAT 穿透，CGNAT 网络可能无法直连。
+局域网 HTTP 只用于自托管开发，不要在不可信网络上输入重要密码。
+
+【字体许可】
+游戏内置“猫啃网扛重族宋（简体版）”，许可见 Licenses/MaokenHeavyLabourerSC。
