@@ -55,6 +55,7 @@ Server/**/*.user
 # 本地敏感 / 过程文件
 # =========================
 DEVELOPMENT_PROGRESS.md
+onlymeread.md
 .env
 .env.*
 *.secret

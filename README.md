@@ -14,9 +14,9 @@
 - **场景与补给**：酸液池持续伤害；敌人掉落经验、样本和医疗包。
 - **程序生成视听**：像素角色、岛屿、UI、弹道和短音效均由代码生成，不依赖外部美术素材。
 
-## 直接运行 Windows 版
+## 运行 Windows 版
 
-解压后保留全部文件和目录，双击 `BiohazardIsland.exe`。
+仓库只包含源码，Windows 构建产物不随仓库上传。可在本地使用 `Biohazard Island > Build Windows Player` 构建；构建后保留全部文件和目录，双击 `BiohazardIsland.exe`。
 
 - **单人 / 局域网主机**：点击 **开始游戏**，不需要启动账号服务。
 - **加入主机**：点击 **加入房间**，在连接面板输入主机 IP 和端口后点击 **连接**。
@@ -28,10 +28,10 @@
 ## 多设备平台适配
 
 - **Windows x64**：键鼠操作，支持窗口缩放、16:9、4:3 平板比例和超宽屏布局。
-- **Android**：APK 位于 `Builds/Android/BiohazardIsland.apk`，支持 ARM64/ARMv7、Android 7+，使用 IL2CPP 与 OpenGL ES 3；强制横屏、左侧虚拟摇杆、刘海/挖孔安全区、移动端 60 FPS 质量档。
+- **Android**：需在本地构建 APK（构建产物不随仓库上传），支持 ARM64/ARMv7、Android 7+，使用 IL2CPP 与 OpenGL ES 3；强制横屏、左侧虚拟摇杆、刘海/挖孔安全区、移动端 60 FPS 质量档。
 - **跨端联机**：Android 与 Windows 使用同一套服务器权威规则，可加入同一房间。推荐 Windows 运行专用服务器，手机填电脑局域网 IPv4，详细步骤见 `Builds/Android/安装说明.txt`。
 - **统一中文字体**：随包内置“猫啃网扛重族宋（简体版）”，不再依赖系统字体；SIL OFL 许可自动复制到 `Licenses/MaokenHeavyLabourerSC`。
-- **验证边界**：APK 已完成构建、双架构、包名、SDK 等级和调试签名验证；当前未连接 Android 真机，不能声称真机运行已验收。APK 使用测试证书，不是商店正式发布签名。
+- **验证边界**：本地 APK 已完成构建、双架构、包名、SDK 等级和调试签名验证；当前未连接 Android 真机，不能声称真机运行已验收。APK 使用测试证书，不是商店正式发布签名。
 
 在 Unity 中使用 `Biohazard Island > Build Android Player` 构建 APK。电脑可用 `--touch-controls` 模拟触控布局。
 
@@ -93,7 +93,7 @@ Server/
 
 ## 验证与复现
 
-当前已通过：35/35 EditMode、Windows/Android 构建、账号 API 与服务重启持久化、真实双人大厅与战斗快照恢复、专用服务器接入与重连。四人正式验收连续运行 1800 秒，记录 3 次完整十波胜利、1 次失败和四端完成标记；两个客户端各一次断线后自动恢复。另以游戏内截图复核 1280×720 桌面及 1024×768 触控布局。详细证据见 `DEVELOPMENT_PROGRESS.md`、`Logs/Stress-performance.json` 与 `Builds/Shots/Final`。
+当前已通过：35/35 EditMode、Windows/Android 构建、账号 API 与服务重启持久化、真实双人大厅与战斗快照恢复、专用服务器接入与重连。四人正式验收连续运行 1800 秒，记录 3 次完整十波胜利、1 次失败和四端完成标记；两个客户端各一次断线后自动恢复。另以游戏内截图复核 1280×720 桌面及 1024×768 触控布局。详细证据见 `Logs/release-editmode-results.xml`、`Logs/Stress-performance.json` 与 `Builds/Shots/Final`。
 
 ```powershell
 # 账号服务与持久化
@@ -110,4 +110,4 @@ Server/
 .\Server\Tests\FourPlayerStress.ps1 -Duration 1800 -RunName Stress
 ```
 
-自动测试会注册临时测试账号；测试机器人只提交正常移动、武器选择和升级 RPC，不开无敌、不改伤害。账号数据、令牌和云档案位于 `Server/Data/server-state.json`，请勿公开分享或打入发布包。
+自动测试会注册临时测试账号；测试机器人只提交正常移动、武器选择和升级 RPC，不开无敌、不改伤害。账号数据、令牌和云档案保存在本地 `Server/Data/` 目录（不随仓库上传），请勿公开分享或打入发布包。
